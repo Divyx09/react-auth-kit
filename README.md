@@ -14,9 +14,9 @@ A comprehensive React authentication system with built-in components for Login, 
 ## Installation
 
 ```bash
-npm install react-auth-kit
+npm install react-auth-system-kit
 # or
-yarn add react-auth-kit
+yarn add react-auth-system-kit
 ```
 
 ## Usage
