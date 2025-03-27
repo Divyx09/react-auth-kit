@@ -1,0 +1,36 @@
+[data-auth-theme="light"] {
+  --auth-bg-color: #ffffff;
+  --auth-text-color: #111827;
+  --auth-primary-color: #3b82f6;
+  --auth-secondary-color: #e5e7eb;
+  --auth-accent-color: #1d4ed8;
+  --auth-border-color: #e5e7eb;
+  --auth-input-bg: #f9fafb;
+  --auth-error-color: #ef4444;
+  --auth-success-color: #10b981;
+  --auth-link-color: #3b82f6;
+  --auth-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+[data-auth-theme="dark"] {
+  --auth-bg-color: #1f2937;
+  --auth-text-color: #f9fafb;
+  --auth-primary-color: #60a5fa;
+  --auth-secondary-color: #374151;
+  --auth-accent-color: #93c5fd;
+  --auth-border-color: #4b5563;
+  --auth-input-bg: #111827;
+  --auth-error-color: #f87171;
+  --auth-success-color: #6ee7b7;
+  --auth-link-color: #60a5fa;
+  --auth-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.auth-form-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--auth-secondary-color);
+  transition: background-color 0.3s ease;
+}
